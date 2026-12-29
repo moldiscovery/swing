@@ -1,5 +1,10 @@
 # Swing
 
+> **Downloads have moved to [moldiscovery/fetch-deps](https://github.com/moldiscovery/fetch-deps).** CI uses its GitHub action and
+> developers run its `fetch-deps.sh` instead of `swing -d`; both read the same `swing.csv`
+> files and authenticate without static access keys. Swing is still needed to upload a new
+> file version (`swing -u`).
+
 Swing is a command line tool used to manage upload and download versioned files from AWS S3. It has been thought as an alternative to Git LFS.
 
 Versioning **MUST** be enabled on the buckets used with Swing for it to work correctly.
